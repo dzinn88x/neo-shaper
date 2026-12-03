@@ -1,0 +1,10 @@
+/* NEO Shaper visual tokens. Reference palette for the custom editor milestone. */
+:root {
+  --neo-background: #08120E;
+  --neo-panel: #0F221B;
+  --neo-text: #DCE7E0;
+  --neo-muted: #789085;
+  --neo-drive: #FF1E56;
+  --neo-volume: #00FF88;
+  --neo-radius: 10px;
+}

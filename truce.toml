@@ -1,0 +1,20 @@
+[vendor]
+name = "DZINN DUARTE"
+id = "com.dzinn88x"
+url = "https://example.com"
+au_manufacturer = "DDUA"
+
+[[plugin]]
+name = "NeoShaper"
+bundle_id = "neo-shaper"
+crate = "neo-shaper"
+category = "effect"
+fourcc = "NSha"
+au_tag = "Effects"
+# VST3 secondary subcategory — drives the Cubase plugin submenu.
+# Tighten to your effect kind: "Delay", "Distortion", "Dynamics",
+# "EQ", "Filter", "Mastering", "Modulation", "Pitch Shift",
+# "Reverb", "Surround", "Analyzer", "Spatial". Leave as "Tools" for
+# generic utilities. Without this, Cubase buckets the plugin under
+# "Other".
+vst3_subcategory = "Tools"
